@@ -1,4 +1,3 @@
-# Composer Vs NPM Vs Bower
 One thing I find funnier than arguments about which package manager is better is the look on developer's faces when I say "Why not just use both?". This demo app demonstrates how an application can leverage several package managers at the same time.
 
 ## Are you crazy? Why even do this?
