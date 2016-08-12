@@ -18,3 +18,5 @@ when you can just as easily do this in your view:
     .addCss('css/style.css', true)
 %}
 ```
+
+I think it is ridiculous ( and an unnecessary cost ) to have to make changes to Controllers  just to be able to make design alterations or changes. 98% of the time, my front-end team do not know PHP OOP, much less the PHP frameworks I usually work in. My keeping your presentation layer and your controllers completely decouple ( to the best of your ability ) you gain the ability to empower the front-end team with full autonomy of the presentation layer. Not to mention it makes it easier to employ front-end developers that are exceptional at their job ( rather than those that are just above "ok" but at least they know PHP ).
