@@ -1,0 +1,1 @@
+Heroku is just awesome. It makes installing Phalcon apps dead simple.
